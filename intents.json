@@ -1,0 +1,166 @@
+{
+"intents": [
+{
+"tag": "greeting",
+"patterns": [
+"Hi",
+"Hello",
+"Hey",
+"Good day",
+"Is anyone there?",
+"Good morning",
+"Good evening",
+"Can you help me?"
+],
+"responses": [
+"Hello, welcome to EasyBuy!",
+"Hi there, how can I help you today?",
+"Welcome to EasyBuy Customer Support."
+],
+"context_set": ""
+},
+
+{
+  "tag": "goodbye",
+  "patterns": [
+    "Bye",
+    "Goodbye",
+    "See you later",
+    "Talk to you later",
+    "Have a nice day"
+  ],
+  "responses": [
+    "Goodbye and thank you for shopping with EasyBuy.",
+    "Have a great day!",
+    "See you again soon."
+  ]
+},
+
+{
+  "tag": "thanks",
+  "patterns": [
+    "Thanks",
+    "Thank you",
+    "That's helpful",
+    "Thanks a lot",
+    "Appreciate it"
+  ],
+  "responses": [
+    "Happy to help!",
+    "You're welcome.",
+    "My pleasure."
+  ]
+},
+
+{
+  "tag": "delivery",
+  "patterns": [
+    "How long does delivery take?",
+    "When will my order arrive?",
+    "What is the delivery time?",
+    "Shipping time",
+    "Delivery information",
+    "How many days for delivery?"
+  ],
+  "responses": [
+    "Most orders are delivered within 3 to 5 business days.",
+    "Delivery usually takes 3 to 5 days."
+  ]
+},
+
+{
+  "tag": "payments",
+  "patterns": [
+    "Do you accept credit cards?",
+    "What payment methods do you accept?",
+    "Can I pay with debit card?",
+    "Can I use UPI?",
+    "Do you accept online payment?",
+    "Payment options"
+  ],
+  "responses": [
+    "We accept credit cards, debit cards, UPI and net banking.",
+    "You can pay using cards, UPI or net banking."
+  ]
+},
+
+{
+  "tag": "returns",
+  "patterns": [
+    "Can I return a product?",
+    "What is your return policy?",
+    "How do returns work?",
+    "Can I get a refund?",
+    "Refund policy",
+    "Return my order"
+  ],
+  "responses": [
+    "Products can be returned within 7 days of delivery.",
+    "We offer a 7-day return policy."
+  ]
+},
+
+{
+  "tag": "order",
+  "patterns": [
+    "Where is my order?",
+    "Track my order",
+    "I want to check my order status",
+    "Order status",
+    "Check my order",
+    "Has my order shipped?"
+  ],
+  "responses": [
+    "Please provide your order ID.",
+    "Can you share your order ID?"
+  ],
+  "context_set": "orderstatus"
+},
+
+{
+  "tag": "orderid",
+  "patterns": [
+    "ORD123",
+    "My order id is ORD123",
+    "Order number ORD123",
+    "ORD456",
+    "My order number is ORD456"
+  ],
+  "responses": [
+    "Your order is currently in transit.",
+    "Your order has been shipped and will arrive soon."
+  ],
+  "context_filter": "orderstatus"
+},
+
+{
+  "tag": "cancel_order",
+  "patterns": [
+    "Cancel my order",
+    "Can I cancel my order?",
+    "Order cancellation",
+    "Stop my order"
+  ],
+  "responses": [
+    "Orders can be cancelled before shipment.",
+    "Please provide your order ID so I can help with cancellation."
+  ]
+},
+
+{
+  "tag": "contact_support",
+  "patterns": [
+    "Contact support",
+    "Customer service",
+    "Talk to a human",
+    "Need assistance",
+    "Support team"
+  ],
+  "responses": [
+    "You can contact our support team at support@easybuy.com.",
+    "Our customer support team is available from 9 AM to 9 PM."
+  ]
+}
+
+]
+}
